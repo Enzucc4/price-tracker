@@ -1,0 +1,16 @@
+[
+  {
+    "categoria": "CPU",
+    "nome": "AMD Ryzen 7 5700X (Idealo)",
+    "url": "https://www.idealo.it/confronta-prezzi/201899339/amd-ryzen-7-5700x.html",
+    "selettore_css": ".productOffers-listItemOfferPrice",
+    "prezzo_target": 140.00
+  },
+  {
+    "categoria": "CPU",
+    "nome": "AMD Ryzen 7 5700X (Trovaprezzi)",
+    "url": "https://www.trovaprezzi.it/processori/prezzi-scheda-prodotto/amd_ryzen_7_5700x",
+    "selettore_css": ".item_basic_price",
+    "prezzo_target": 140.00
+  }
+]
