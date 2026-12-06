@@ -1,0 +1,43 @@
+name: Price Tracker
+
+on:
+  schedule:
+    # Esegue lo script ogni 2 ore (al minuto 0)
+    - cron: '17 8,12,16,20 * * *'
+  workflow_dispatch: # Permette di lanciarlo a mano per fare i test
+
+permissions:
+  contents: write # Serve per salvare il file ultimi_prezzi.json
+
+jobs:
+  controlla-prezzi:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Scarica i file del repository
+        uses: actions/checkout@v4
+
+      - name: Imposta Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Installa librerie e browser
+        run: |
+          pip install -r requirements.txt
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: Esegui il tracker (con schermo virtuale)
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+        run: xvfb-run --auto-servernum python tracker.py
+
+      - name: Salva lo storico dei prezzi
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add ultimi_prezzi.json
+          git diff --quiet && git diff --staged --quiet || git commit -m "Aggiorna ultimi prezzi"
+          git push
