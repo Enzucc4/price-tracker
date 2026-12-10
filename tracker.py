@@ -27,7 +27,11 @@ def invia_telegram(messaggio):
 
 
 def pulisci_prezzo(testo_prezzo):
-    testo = re.sub(r"[^\d,\.]", "", testo_prezzo)
+    """Estrae solo il primo prezzo valido (es. '231,13 € 0,23 €/GB' -> 231.13)."""
+    match = re.search(r"\d{1,3}(?:\.\d{3})*,\d{2}|\d+(?:[.,]\d{1,2})?", testo_prezzo)
+    if not match:
+        raise ValueError(f"Nessun prezzo trovato in: {testo_prezzo}")
+    testo = match.group(0)
     if "," in testo and "." in testo:
         testo = testo.replace(".", "").replace(",", ".")
     elif "," in testo:
