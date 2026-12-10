@@ -1,16 +1,100 @@
 [
   {
-    "categoria": "CPU",
-    "nome": "AMD Ryzen 7 5700X (Idealo)",
-    "url": "https://www.idealo.it/confronta-prezzi/201899339/amd-ryzen-7-5700x.html",
+    "categoria": "SSD Top",
+    "nome": "WD_BLACK SN850X 1TB (Idealo)",
+    "url": "https://www.idealo.it/confronta-prezzi/202070636/western-digital-black-sn850x.html",
     "selettore_css": ".productOffers-listItemOfferPrice",
-    "prezzo_target": 140.00
+    "prezzo_target": 125.00
   },
   {
-    "categoria": "CPU",
-    "nome": "AMD Ryzen 7 5700X (Trovaprezzi)",
-    "url": "https://www.trovaprezzi.it/processori/prezzi-scheda-prodotto/amd_ryzen_7_5700x",
+    "categoria": "SSD Top",
+    "nome": "WD_BLACK SN850X 1TB (Trovaprezzi)",
+    "url": "https://www.trovaprezzi.it/hard-disk/prezzi-scheda-prodotto/western_digital_black_sn850x_nvme_ssd_1_tb-v",
     "selettore_css": ".item_basic_price",
-    "prezzo_target": 140.00
+    "prezzo_target": 125.00
+  },
+  {
+    "categoria": "SSD Top",
+    "nome": "Samsung 990 PRO 1TB (Idealo)",
+    "url": "https://www.idealo.it/confronta-prezzi/202132329/samsung-990-pro.html",
+    "selettore_css": ".productOffers-listItemOfferPrice",
+    "prezzo_target": 125.00
+  },
+  {
+    "categoria": "SSD Top",
+    "nome": "Samsung 990 PRO 1TB (Trovaprezzi)",
+    "url": "https://www.trovaprezzi.it/hard-disk/prezzi-scheda-prodotto/samsung_ssd_990_pro_1_tb-v",
+    "selettore_css": ".item_basic_price",
+    "prezzo_target": 125.00
+  },
+  {
+    "categoria": "SSD Top",
+    "nome": "Crucial T500 1TB (Idealo)",
+    "url": "https://www.idealo.it/confronta-prezzi/203449666/crucial-t500.html",
+    "selettore_css": ".productOffers-listItemOfferPrice",
+    "prezzo_target": 125.00
+  },
+  {
+    "categoria": "SSD Top",
+    "nome": "Crucial T500 1TB (Trovaprezzi)",
+    "url": "https://www.trovaprezzi.it/hard-disk/prezzi-scheda-prodotto/crucial_t500",
+    "selettore_css": ".item_basic_price",
+    "prezzo_target": 125.00
+  },
+  {
+    "categoria": "SSD Top",
+    "nome": "Kingston KC3000 1TB (Idealo)",
+    "url": "https://www.idealo.it/confronta-prezzi/201679735/kingston-kc3000.html",
+    "selettore_css": ".productOffers-listItemOfferPrice",
+    "prezzo_target": 125.00
+  },
+  {
+    "categoria": "SSD Top",
+    "nome": "Kingston KC3000 1TB (Trovaprezzi)",
+    "url": "https://www.trovaprezzi.it/hard-disk/prezzi-scheda-prodotto/kingston_kc3000_m_2_1_tb-v",
+    "selettore_css": ".item_basic_price",
+    "prezzo_target": 125.00
+  },
+  {
+    "categoria": "SSD Best-buy",
+    "nome": "Lexar NM790 1TB (Idealo)",
+    "url": "https://www.idealo.it/confronta-prezzi/202893404/lexar-nm790.html",
+    "selettore_css": ".productOffers-listItemOfferPrice",
+    "prezzo_target": 125.00
+  },
+  {
+    "categoria": "SSD Best-buy",
+    "nome": "Lexar NM790 1TB (Trovaprezzi)",
+    "url": "https://www.trovaprezzi.it/hard-disk/prezzi-scheda-prodotto/lexar_nm790_m_2_1_tb-v",
+    "selettore_css": ".item_basic_price",
+    "prezzo_target": 125.00
+  },
+  {
+    "categoria": "SSD Best-buy",
+    "nome": "Samsung 990 EVO Plus 1TB (Idealo)",
+    "url": "https://www.idealo.it/confronta-prezzi/204850860/samsung-990-evo-plus.html",
+    "selettore_css": ".productOffers-listItemOfferPrice",
+    "prezzo_target": 125.00
+  },
+  {
+    "categoria": "SSD Best-buy",
+    "nome": "Samsung 990 EVO Plus 1TB (Trovaprezzi)",
+    "url": "https://www.trovaprezzi.it/hard-disk/prezzi-scheda-prodotto/samsung_990_evo_plus_m_2_1_tb-v",
+    "selettore_css": ".item_basic_price",
+    "prezzo_target": 125.00
+  },
+  {
+    "categoria": "SSD Best-buy",
+    "nome": "BIWIN Black Opal NV7400 1TB (Idealo)",
+    "url": "https://www.idealo.it/confronta-prezzi/207280335/biwin-black-opal-nv7400.html",
+    "selettore_css": ".productOffers-listItemOfferPrice",
+    "prezzo_target": 125.00
+  },
+  {
+    "categoria": "SSD Best-buy",
+    "nome": "BIWIN Black Opal NV7400 1TB (Trovaprezzi)",
+    "url": "https://www.trovaprezzi.it/prezzo_hard-disk_biwin_black_opal_nv7400.aspx",
+    "selettore_css": ".item_basic_price",
+    "prezzo_target": 125.00
   }
 ]
