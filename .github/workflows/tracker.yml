@@ -2,8 +2,11 @@ name: Price Tracker
 
 on:
   schedule:
-    # Esegue lo script ogni 2 ore (al minuto 0)
-    - cron: '17 8,12,16,20 * * *'
+    # Esegue lo script ogni 2 ore (al minuto on:
+    - cron: '17 8 * * *'
+    - cron: '17 12 * * *'
+    - cron: '17 16 * * *'
+    - cron: '17 20 * * *'
   workflow_dispatch: # Permette di lanciarlo a mano per fare i test
 
 permissions:
